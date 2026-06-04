@@ -1,17 +1,42 @@
-# lecture_10_exercises
+# 📱 Lecture 10 Exercises - Flutter & Firebase Integration
 
-A new Flutter project.
+هذا المشروع هو تطبيق متكامل مبني باستخدام **Flutter** و **Firebase**، يغطي التمارين الثلاثة المطلوبة في المحاضرة العاشرة (نظام الدخول، قاعدة البيانات، ونظام المفضلة).
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## 🚀 التمارين المنجزة (Implemented Exercises)
 
-A few resources to get you started if this is your first Flutter project:
+### 1. نظام المصادقة (Exercise 1: Authentication)
+* تسجيل مستخدم جديد (Sign Up) وإرسال البيانات لـ Firebase Auth.
+* تسجيل الدخول (Login) للمستخدمين المسجلين.
+* إدارة حالة المستخدم (Auth State) باستخدام `StreamBuilder`.
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+### 2. قائمة المنتجات (Exercise 2: Cloud Firestore)
+* ربط التطبيق بقاعدة بيانات **Cloud Firestore**.
+* جلب المنتجات من مجموعة `products` وعرضها في شاشة المتجر.
+* تحديث البيانات لحظياً باستخدام `Snapshots`.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+### 3. نظام المفضلة (Exercise 3: Personal Favorites)
+* إضافة زر "قلب" لكل منتج لحفظه في المفضلة.
+* تخزين المفضلة في مسار خاص لكل مستخدم: `users/{userId}/favorites`.
+* إمكانية إضافة وحذف المنتجات من المفضلة بضغطة زر.
+
+---
+
+## 🛠️ التقنيات المستخدمة (Tech Stack)
+* **Framework:** Flutter
+* **Database:** Cloud Firestore
+* **Auth:** Firebase Authentication
+* **Architecture:** Services & Models structure
+
+---
+
+## 🔧 كيفية التشغيل (Setup Instructions)
+1. قم بتحميل المستودع (Clone).
+2. تأكد من وجود ملف `google-services.json` في مجلد `android/app/`.
+3. نفذ الأمر `flutter pub get` لتحميل المكتبات.
+4. شغل التطبيق باستخدام `flutter run`.
+
+---
+
+زيد  الشاذلي 
