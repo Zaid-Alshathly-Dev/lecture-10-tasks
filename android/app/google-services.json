@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "35181914380",
+    "project_id": "lecture-10-exercises",
+    "storage_bucket": "lecture-10-exercises.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:35181914380:android:8e3e605a1b915946a04129",
+        "android_client_info": {
+          "package_name": "com.example.lecture_10_exercises"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB6EHFxA0P7jXdEewQ5Bd3MPZ_5EzUkZNY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
